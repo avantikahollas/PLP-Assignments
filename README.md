@@ -1,3 +1,3 @@
-# Programming Languagae Principles
+# Programming Language Principles
 
 This repository contains the programming assignments from the course COP5556.
